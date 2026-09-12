@@ -1,0 +1,36 @@
+﻿//Console.WriteLine("Введите ваше имя:");
+//string name = Console.ReadLine();
+//Console.WriteLine("Меня зовут " + name);
+//Console.WriteLine("Меня зовут {0}", name);
+//Console.WriteLine($"Меня зовут {name}");
+
+//Console.Write("Введите x:");
+//int x= int.Parse(Console.ReadLine());
+//Console.Write("Введите y:");
+//int y= Convert.ToInt32(Console.ReadLine());
+//int s = x + y;
+//Console.WriteLine($"{x}+{y}={s}");
+
+//float x = 3.7F;
+//double y = Math.Pow(x, 7);
+//Console.Write("Введите угол в градусах:");
+//double angle = double.Parse(Console.ReadLine());
+//double y=Math.Sin(angle*Math.PI/180);
+//Console.WriteLine($"y={y:f2}");
+
+//Console.Write("Введите степень числа:");
+//double number = double.Parse(Console.ReadLine());
+//double y = Math.Exp(7 * number);
+Console.Write("Введите y:");
+double y = int.Parse(Console.ReadLine());
+double Z = 3*y+Math.Sqrt(y*y*y+1);
+Console.WriteLine($"Z={Z:f2}");
+
+
+
+
+
+
+
+
+
