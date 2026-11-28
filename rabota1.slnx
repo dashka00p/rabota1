@@ -1,3 +1,12 @@
 <Solution>
-  <Project Path="rabota1/rabota1.csproj" />
+  <Project Path="../../../../../source/repos/rabota1/lab2/lab2.csproj" Id="de464ea4-ff2b-42e9-a24d-324bac143b80" />
+  <Project Path="../../../../../source/repos/rabota1/lab3/lab3.csproj" Id="08d2bdfe-3a7b-454a-aac3-44a3e4623172" />
+  <Project Path="../../../../../source/repos/rabota1/lab4/lab4.csproj" Id="f0b07132-9f6c-4fb5-9dba-485e6487fff7" />
+  <Project Path="../../../../../source/repos/rabota1/lab4_2/lab4_2.csproj" Id="74db07df-fbc1-477a-a9ec-82c2181bf533" />
+  <Project Path="../../../../../source/repos/rabota1/rabota1/rabota1.csproj" />
+  <Project Path="lab5_1/lab5_1.csproj" Id="7df4a0e1-116e-4685-b695-b4aff782fc41" />
+  <Project Path="lab5_2/lab5_2.csproj" Id="da4fa88a-7834-4abd-b497-9850ba8cef11" />
+  <Project Path="Lab7_1/Lab7_1.csproj" Id="15b344a2-02e4-47e4-8b9e-baa622274fbf" />
+  <Project Path="Lab8/Lab8.csproj" Id="778ce454-ac7e-4a0e-9839-4771fe153631" />
+  <Project Path="Lab9/Lab9.csproj" Id="3d189e38-1b30-4252-88c1-cd8d26624cab" />
 </Solution>
