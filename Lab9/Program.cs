@@ -64,37 +64,40 @@
 //}
 
 //20 вариант базовый уровень
-Console.Write("Введите х:");
-double x =double.Parse(Console.ReadLine()!);
-Console.Write("Введите y:");
-double y = double.Parse(Console.ReadLine()!);
-Numbers numbers = new Numbers(x, y);
-numbers.Print();
-public class Numbers
-{
-    private double a;
-    public double A
-    {
-        get {  return a; }
-        set { a = value; }
-    }
-    private double b;
-    public double B
-    {
-        get { return b; }
-        set { b = value; }
-    }
-    public Numbers (double _a, double _b)
-    {
-        A= _a;
-        B= _b;
-    }
-    private double R()
-    {
-        return (A * A) - (B * B);
-    }
-    public void Print()
-    {
-        Console.WriteLine(R());
-    }
-}
+//Console.Write("Введите х:");
+//double x = double.Parse(Console.ReadLine()!);
+//Console.Write("Введите y:");
+//double y = double.Parse(Console.ReadLine()!);
+//Numbers numbers = new Numbers(x, y);
+//numbers.Print();
+//public class Numbers
+//{
+//    private double a;
+//    public double A
+//    {
+//        get { return a; }
+//        set { a = value; }
+//    }
+//    private double b;
+//    public double B
+//    {
+//        get { return b; }
+//        set { b = value; }
+//    }
+//    public Numbers(double _a, double _b)
+//    {
+//        A = _a;
+//        B = _b;
+//    }
+//    private double R()
+//    {
+//        return (A * A) - (B * B);
+//    }
+//    public void Print()
+//    {
+//        Console.WriteLine(R());
+//    }
+//}
+
+
+
