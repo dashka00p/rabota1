@@ -6,7 +6,7 @@ double a = double.Parse(Console.ReadLine()!);
 Console.Write("Введите b:");
 double b = double.Parse(Console.ReadLine()!);
 Numbers numbers = new Numbers(a, b);
-numbers.Print();
+numbers.Print();  
 
 Console.Write("Введите x:");
 double x = double.Parse(Console.ReadLine()!);
